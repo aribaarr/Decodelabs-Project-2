@@ -1,0 +1,11 @@
+# Decodelabs Project 2 - Backend API
+## Description
+Ye Node.js Express Backend API hai. Users ka data handle karta hai.
+## How to Run
+1. npm install
+2. node server.js
+## Endpoints
+- GET /users
+- GET /users/:id
+- POST /users
+- GET /users/:id/posts
